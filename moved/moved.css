@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px 18px calc(24px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,#FFE9D6 0%,#FFF6EC 46%);color:#46352D;
+  font:500 16px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+.card{width:100%;max-width:380px;padding:28px 22px 22px;border-radius:28px;background:#FFFDF8;border:2px solid #F1DCC8;
+  box-shadow:0 4px 0 #EED6BF,0 18px 30px -18px rgba(120,70,40,.35);text-align:center}
+.art{display:block;margin:0 auto 10px;border-radius:24px}
+.kicker{margin:0;font-size:13px;font-weight:700;color:#C8573B;letter-spacing:.02em}
+.title{margin:4px 0 10px;font-size:24px;line-height:1.35;font-weight:800}
+.addr{display:inline-block;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:#FFF1C9;border:1.5px solid #F4D88A;font-weight:700;font-size:15px}
+.text{margin:0 0 18px;font-size:15px;color:#5B4639}
+.text b{color:#46352D}
+.lead{margin:0 0 8px;font-weight:700}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin:0;padding:12px 16px;border-radius:18px;
+  border:2px solid #46352D;background:#FF8B6D;color:#3A2418;font:inherit;font-size:17px;font-weight:800;text-decoration:none;cursor:pointer;
+  box-shadow:0 4px 0 #46352D;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #46352D}
+.btn[disabled]{opacity:.6}
+.btn--ghost{min-height:50px;margin-top:10px;background:#fff;font-size:16px;box-shadow:0 3px 0 #46352D}
+.btn:focus-visible,.more:focus-visible,.link:focus-visible{outline:3px solid #2F7DD1;outline-offset:3px}
+.msg{min-height:1.4em;margin:10px 0 0;font-size:14px;color:#A2432B}
+.msg:empty{min-height:0;margin:0}
+.small{margin:14px 0 0;font-size:13px;color:#765E50}
+.more{margin:14px 0 0;padding:8px 4px;border:0;background:none;color:#765E50;font:inherit;font-size:13.5px;text-decoration:underline;cursor:pointer}
+.manual{margin-top:8px;padding:16px 14px 14px;border-radius:18px;background:#FFF6EC;text-align:left}
+.manual .text{margin-bottom:12px;font-size:14px}
+.code{display:block;width:100%;margin-top:10px;padding:10px;border-radius:12px;border:1.5px solid #E5CDB8;font:12px/1.4 ui-monospace,monospace;word-break:break-all;resize:none}
+.link{color:#C8573B;font-weight:700}
